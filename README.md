@@ -35,9 +35,9 @@ Hi! I'm **Abdiel**, an IT student at **Universitas Brawijaya** passionate about 
 
 <div align="center">
 
-![Abdiel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdielrayman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=63d2ff&icon_color=a78bfa&text_color=e2eaf4)
+![Abdiel's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=abdielrayman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=63d2ff&icon_color=a78bfa&text_color=e2eaf4)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdielrayman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=63d2ff&text_color=e2eaf4)
+![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=abdielrayman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=63d2ff&text_color=e2eaf4)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=abdielrayman&theme=tokyonight&hide_border=true&background=0d1117&ring=63d2ff&fire=a78bfa&currStreakLabel=63d2ff)
 
